@@ -1,0 +1,13 @@
+.btn-blue {
+  background-color: #1EDD88; /* Couleur verte de tes fleurs ou ton logo */
+  padding: 16px 36px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.btn-blue:hover {
+  opacity: 0.8;
+}

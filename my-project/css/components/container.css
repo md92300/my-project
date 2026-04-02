@@ -1,0 +1,5 @@
+.container {
+  width: 80%;
+  max-width: 1000px; /* Évite que ce soit trop large sur les très grands écrans */
+  margin: 0 auto;    /* Centre le bloc au milieu */
+}

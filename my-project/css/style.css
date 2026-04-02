@@ -1,0 +1,22 @@
+/* 1. Importation des polices */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* 2. Importation des composants (Vérifie bien que ces fichiers existent) */
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/avatar.css");
+
+/* 3. Styles globaux pour la page */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #F7F7F7; /* Un gris très léger pour le fond */
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
